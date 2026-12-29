@@ -1,6 +1,6 @@
 <?php
 
-namespace IanFlanagan\RectorRules\MakeClassesFinal\Tests\Fixture;
+namespace IanFlanagan\RectorRules\MakeNonAbstractClassesFinal\Tests\Fixture;
 
 use Attribute;
 
@@ -16,7 +16,7 @@ class Handler
 -----
 <?php
 
-namespace IanFlanagan\RectorRules\MakeClassesFinal\Tests\Fixture;
+namespace IanFlanagan\RectorRules\MakeNonAbstractClassesFinal\Tests\Fixture;
 
 use Attribute;
 

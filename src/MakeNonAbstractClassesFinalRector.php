@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace IanFlanagan\RectorRules\MakeClassesFinal;
+namespace IanFlanagan\RectorRules\MakeNonAbstractClassesFinal;
 
 use Override;
 use PhpParser\Modifiers;
@@ -17,7 +17,7 @@ use Rector\RuleDoc\RuleDefinition;
  * Adds `final` to every named class that is neither `final` nor `abstract`. Leaves anonymous
  * classes alone; interfaces, traits and enums are other node types, so it never sees them.
  */
-final class MakeClassesFinalRector extends AbstractRector implements DocumentedRuleInterface
+final class MakeNonAbstractClassesFinalRector extends AbstractRector implements DocumentedRuleInterface
 {
     #[Override]
     public function getRuleDefinition(): RuleDefinition

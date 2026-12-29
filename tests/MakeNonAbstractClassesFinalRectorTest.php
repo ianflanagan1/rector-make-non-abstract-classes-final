@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace IanFlanagan\RectorRules\MakeClassesFinal\Tests;
+namespace IanFlanagan\RectorRules\MakeNonAbstractClassesFinal\Tests;
 
-use IanFlanagan\RectorRules\MakeClassesFinal\MakeClassesFinalRector;
+use IanFlanagan\RectorRules\MakeNonAbstractClassesFinal\MakeNonAbstractClassesFinalRector;
 use Iterator;
 use Override;
 use PHPUnit\Framework\Attributes\DataProvider;
@@ -15,7 +15,7 @@ use Rector\Testing\PHPUnit\AbstractRectorTestCase;
  * before the rule, then a ----- line and the code the rule should produce; one without a -----
  * line holds code the rule must leave unchanged.
  */
-final class MakeClassesFinalRectorTest extends AbstractRectorTestCase
+final class MakeNonAbstractClassesFinalRectorTest extends AbstractRectorTestCase
 {
     /**
      * @return Iterator<array-key, array{string}>
@@ -33,7 +33,7 @@ final class MakeClassesFinalRectorTest extends AbstractRectorTestCase
 
     public function test_the_rules_code_samples_show_what_it_does(): void
     {
-        $codeSamples = $this->make(MakeClassesFinalRector::class)->getRuleDefinition()->getCodeSamples();
+        $codeSamples = $this->make(MakeNonAbstractClassesFinalRector::class)->getRuleDefinition()->getCodeSamples();
         $this->assertNotEmpty($codeSamples);
 
         foreach ($codeSamples as $codeSample) {

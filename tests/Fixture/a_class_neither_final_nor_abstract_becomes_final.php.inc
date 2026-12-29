@@ -1,6 +1,6 @@
 <?php
 
-namespace IanFlanagan\RectorRules\MakeClassesFinal\Tests\Fixture;
+namespace IanFlanagan\RectorRules\MakeNonAbstractClassesFinal\Tests\Fixture;
 
 class Order
 {
@@ -11,7 +11,7 @@ class Order
 -----
 <?php
 
-namespace IanFlanagan\RectorRules\MakeClassesFinal\Tests\Fixture;
+namespace IanFlanagan\RectorRules\MakeNonAbstractClassesFinal\Tests\Fixture;
 
 final class Order
 {

@@ -1,20 +1,20 @@
-# rector-make-classes-final
+# rector-make-non-abstract-classes-final
 
 A Rector rule that adds `final` to every named class that is neither `final` nor `abstract`.
 
 ## Installation
 
 ```sh
-composer require --dev ianflanagan1/rector-make-classes-final
+composer require --dev ianflanagan1/rector-make-non-abstract-classes-final
 ```
 
 Then add the rule to your `rector.php`:
 
 ```php
-use IanFlanagan\RectorRules\MakeClassesFinal\MakeClassesFinalRector;
+use IanFlanagan\RectorRules\MakeNonAbstractClassesFinal\MakeNonAbstractClassesFinalRector;
 
 return RectorConfig::configure()
-    ->withRules([MakeClassesFinalRector::class]);
+    ->withRules([MakeNonAbstractClassesFinalRector::class]);
 ```
 
 Requires PHP 8.3+ and Rector 2.8+.

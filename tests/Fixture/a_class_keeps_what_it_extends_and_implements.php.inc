@@ -1,6 +1,6 @@
 <?php
 
-namespace IanFlanagan\RectorRules\MakeClassesFinal\Tests\Fixture;
+namespace IanFlanagan\RectorRules\MakeNonAbstractClassesFinal\Tests\Fixture;
 
 use Countable;
 use DomainException;
@@ -17,7 +17,7 @@ class OrderNotFound extends DomainException implements Countable
 -----
 <?php
 
-namespace IanFlanagan\RectorRules\MakeClassesFinal\Tests\Fixture;
+namespace IanFlanagan\RectorRules\MakeNonAbstractClassesFinal\Tests\Fixture;
 
 use Countable;
 use DomainException;

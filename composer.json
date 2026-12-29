@@ -1,5 +1,5 @@
 {
-    "name": "ianflanagan1/rector-make-classes-final",
+    "name": "ianflanagan1/rector-make-non-abstract-classes-final",
     "description": "A Rector rule that makes every named class final unless it is abstract.",
     "type": "rector-extension",
     "license": "MIT",
@@ -21,12 +21,12 @@
     },
     "autoload": {
         "psr-4": {
-            "IanFlanagan\\RectorRules\\MakeClassesFinal\\": "src/"
+            "IanFlanagan\\RectorRules\\MakeNonAbstractClassesFinal\\": "src/"
         }
     },
     "autoload-dev": {
         "psr-4": {
-            "IanFlanagan\\RectorRules\\MakeClassesFinal\\Tests\\": "tests/"
+            "IanFlanagan\\RectorRules\\MakeNonAbstractClassesFinal\\Tests\\": "tests/"
         }
     },
     "config": {

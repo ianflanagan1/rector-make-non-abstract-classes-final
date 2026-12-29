@@ -1,6 +1,6 @@
 <?php
 
-namespace IanFlanagan\RectorRules\MakeClassesFinal\Tests\Fixture;
+namespace IanFlanagan\RectorRules\MakeNonAbstractClassesFinal\Tests\Fixture;
 
 abstract readonly class Amount
 {
